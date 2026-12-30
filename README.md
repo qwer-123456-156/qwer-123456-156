@@ -1,6 +1,7 @@
 # 谢佳峻
 
-**可复核的 AI 评测与验证机制｜独立研究**
+**可复核的 AI 评测与验证机制｜独立研究**  
+*Auditable AI evaluation & verification — preregistered multi-model audits, calibration studies, and interactive prototypes.*
 
 把“看起来相似”“结论一致”“已经检查过”从默认信任，变成可预注册、可复算、可审计的证据。
 
