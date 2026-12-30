@@ -9,6 +9,7 @@
 - 交互全景台：[打开演示](https://qwer-123456-156.github.io/isomorphism-public/atlas_20261226/)
 - 公开站：[isomorphism-public](https://qwer-123456-156.github.io/isomorphism-public/)
 - 最新工作：[强模型 gate-leak 复核边界汇总](https://github.com/qwer-123456-156/isomorphism-collapse/blob/main/gate_leak_frontier_review_20261230/SUMMARY_AND_BOUNDARIES.md)
+- 开放验证工具包：[VerifyKit v0.1](https://github.com/qwer-123456-156/isomorphism-collapse/blob/main/verification_kit/README.md)
 
 ## 我在做什么
 
@@ -37,6 +38,13 @@
 - 五页可操作设计全景台、关系判断卡，以及可点击的计算器；
 - 12 个合成 action badcase、action schema、12 个对抗样例与审计清单；
 - 安全治理部分明确标为**纯合成**，不是现实效果或生产系统。
+
+### 4. VerifyKit v0.1：可复用的验证试点包
+
+- 开源、仅标准库：盲化任务生成、严格 JSON schema、跨顺序一致性分析、任务级保守汇总与 SHA-256 清单；
+- 附真实人工试点协议、CSV 评审表单、试点申请 Issue 模板；
+- 兼容复跑已发布 19 条 gate-leak 复核，重现 A=15 / B=4 / C=0；
+- 不调用模型、不执行候选代码、不替代独立人工评审。
 
 ## 可以一起做什么
 
